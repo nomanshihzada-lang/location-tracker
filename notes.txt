@@ -1,12 +1,9 @@
-Location Tracker Version 1.0 - Developed by All Technology Update 🇵🇰
-Project: Noman Khan
-Present: Pakistan 🇵🇰
-
-Description:
-Location Tracker is a specialized accessibility plugin designed for Jieshuo (Commentary Screen Reader) users. Unlike basic location tools that only announce the city name, this extension retrieves real-time GPS and network coordinates along with detailed reverse-geocoded address components including house or building number, street name, neighborhood, city, district, province, postal code, and country.
-
-Key Features:
-- Complete swipe-friendly accessibility layout for effortless screen reader navigation.
-- Multi-language support allowing instant conversion of location details and summaries into dozens of global and regional languages.
-- One-tap copying for individual address lines or the complete address with a direct Google Maps link.
-- Real-time GPS accuracy indicator in meters.
+What's New in Version 1.1:
+1. Instant Zero-Hang Launch: Eliminated UI freezing and delays by loading the location dialog immediately and fetching nearby places asynchronously without blocking Jieshuo.
+2. Famous Places Around Your Area (Delivery & Parcel Points): Automatically scans a 1 km radius around your location and lists the exact names, categories, and distances (in meters) of nearby famous mosques, hospitals, clinics, pharmacies, schools, banks, markets, petrol pumps, and bus stops—each on a separate swipeable item for effortless parcel and delivery guidance.
+3. Direct WhatsApp Share: Share your complete address, nearby famous places, and live Google Maps link directly to WhatsApp with a single tap.
+4. Accessibility & Stability Upgrades:
+   - High-contrast dark theme locked for clear visibility on all phones.
+   - Smart filtering removes raw map codes so only clean, real place names are shown.
+   - Clean non-repetitive speech summary and smooth sub-dialog focus navigation.
+   - Default English interface with support for 40+ global and regional languages.
